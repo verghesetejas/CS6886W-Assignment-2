@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Experiment tracking
+wandb/
+.wandb/
+
+# Large datasets
+data/
+datasets/
+
+# Model checkpoints and weights
+outputs/*.pt
+outputs/*.pth
+outputs/*.ckpt
+outputs/
+
+# Temporary files
+*.log
+.DS_Store
+.vscode/
+*.pyc
